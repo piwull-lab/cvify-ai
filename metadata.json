@@ -1,0 +1,6 @@
+{
+  "name": "CVify AI",
+  "description": "Platform pembuat CV profesional berbasis AI untuk mahasiswa, fresh graduate, dan profesional Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
